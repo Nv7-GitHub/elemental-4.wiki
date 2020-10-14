@@ -10,4 +10,4 @@ const (
 )
 
 ```
- Generate the code using the command `go generate`. Finally, use `go run dist.go`. The HTML and JS files are already set up. The files in the `dist` folder contain Elemental 4, using your database. Upload them to any hosting service, there isn't a backend! I am currently using Firebase Hosting.
+ Generate the code using the command `go generate`. Finally, use `go run dist.go`. The HTML and JS files are already set up. The files in the `dist` folder contain Elemental 4, using your database. Upload them to any hosting service, there isn't a backend! I am currently using Firebase Hosting. These instructions have a lot of room for error, contact me if need help by raising an issue.
