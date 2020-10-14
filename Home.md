@@ -1,1 +1,1 @@
-Welcome to the elemental-4 wiki!
+Welcome to the elemental-4 wiki! You can find the Roadmap and progress in the [Projects](https://github.com/Nv7-GitHub/elemental-4/projects) section. There is a tutorial on setting it up with your own database if you want too!
